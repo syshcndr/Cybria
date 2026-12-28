@@ -3,10 +3,28 @@
 > **Showcase Repository:** Source code for this project is kept in a private repository as it was built for a freelance client (`cybria.tech`).
 
 ## Overview
-Multi-page agency website built for **Cybria** (`cybria.tech`), showcasing the company's suite of software and digital services.
+Multi-page agency website built for **Cybria** (`cybria.tech`), showcasing the company's software, web, mobile app, data, and design services alongside client portfolio works.
+
+## Screenshots
+
+### Homepage Hero
+![Cybria Homepage Hero](./screenshots/home-hero.png)
+
+### Service Pages
+| Website Development | Software Development |
+|---|---|
+| ![Website Services](./screenshots/website.png) | ![Software Services](./screenshots/software.png) |
+
+### Full Homepage Preview
+<details>
+<summary>Click to view full-page screenshot</summary>
+
+![Cybria Full Homepage](./screenshots/home-full.png)
+
+</details>
 
 ## Pages & Capabilities
-- Company Overview & Landing Page
+- Company Overview & Portfolio Showcase
 - Web Development
 - Mobile App Development
 - Custom Software Solutions
